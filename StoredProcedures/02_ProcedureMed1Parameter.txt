@@ -1,0 +1,1 @@
+Stored procedures har ikke nogen made at retunere værdier på, ud over måske i debuggeren med en RAISE NOTICE, men det virker ikke rigtigt til denne opgave. Derfor er denne opgave umulig at udføre.
