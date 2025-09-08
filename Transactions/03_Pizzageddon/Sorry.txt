@@ -1,0 +1,1 @@
+Da vores pizzageddon opgaven var lavet i mssql, og vi derfor var nødt til at skifte over i den, opstod adskellige uforudsete problemer. Derfor nåede vi desværre ikke de sidste få opgaver.
